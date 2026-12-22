@@ -1,0 +1,14 @@
+[gd_resource type="Theme" format=3 uid="uid://qayjoxaf2rp2"]
+
+[sub_resource type="SystemFont" id="SystemFont_j2q5q"]
+font_names = PackedStringArray("Noto Serif")
+
+[sub_resource type="SystemFont" id="SystemFont_amlv4"]
+font_names = PackedStringArray("Noto Serif")
+
+[resource]
+Button/font_sizes/font_size = 60
+Button/fonts/font = SubResource("SystemFont_j2q5q")
+Label/font_sizes/font_size = 50
+Label/fonts/font = SubResource("SystemFont_amlv4")
+LineEdit/font_sizes/font_size = 48

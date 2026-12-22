@@ -1,0 +1,303 @@
+[gd_scene format=3 uid="uid://bdj4fllw1w2km"]
+
+[ext_resource type="Texture2D" uid="uid://cwsfw7adhu6o1" path="res://ezgif-8f1070a4fd8ef4a8.png" id="1_wtcfe"]
+[ext_resource type="Theme" uid="uid://qayjoxaf2rp2" path="res://new_theme.tres" id="2_0e48y"]
+[ext_resource type="Script" uid="uid://chaimisopiue7" path="res://control.gd" id="2_epypp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0e48y"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(0, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_epypp"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(637, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0hol4"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(1274, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q6r6c"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(1911, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kdubu"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(2548, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d21ai"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(3185, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rj586"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(3822, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4d7sh"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(4459, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ir8iy"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(5096, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hqns4"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(5733, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x0ka3"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(6370, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0h7mo"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(7007, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nr8wp"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(7644, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d2bti"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(8281, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ta5nu"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(8918, 0, 637, 358)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_flf07"]
+atlas = ExtResource("1_wtcfe")
+region = Rect2(9555, 0, 637, 358)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k73cj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0e48y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_epypp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0hol4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q6r6c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kdubu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d21ai")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rj586")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4d7sh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ir8iy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hqns4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x0ka3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0h7mo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nr8wp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d2bti")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ta5nu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_flf07")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SystemFont" id="SystemFont_wtcfe"]
+font_names = PackedStringArray("Noto Serif")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_epypp"]
+bg_color = Color(0.1637182, 0.11109916, 0.07387427, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Node2D" type="Node2D" unique_id=1659774222]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1700059054]
+position = Vector2(580.0123, 504.875)
+scale = Vector2(2.8331006, 2.8331003)
+sprite_frames = SubResource("SpriteFrames_k73cj")
+autoplay = "default"
+
+[node name="Control" type="Control" parent="." unique_id=1433816559]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_epypp")
+
+[node name="Panel" type="Panel" parent="Control" unique_id=1455496632]
+layout_mode = 0
+offset_left = 117.0
+offset_top = 111.0
+offset_right = 1041.0
+offset_bottom = 904.0
+theme = ExtResource("2_0e48y")
+
+[node name="Label" type="Label" parent="Control/Panel" unique_id=47365670]
+layout_mode = 0
+offset_left = 131.0
+offset_top = 20.0
+offset_right = 789.0
+offset_bottom = 156.0
+theme_override_fonts/font = SubResource("SystemFont_wtcfe")
+theme_override_font_sizes/font_size = 72
+text = "ПОДАРУНОЧКИ: 0"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control/Panel" unique_id=1428467684]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 145.0
+offset_right = 303.0
+offset_bottom = 730.0
+
+[node name="Label" type="Label" parent="Control/Panel/VBoxContainer" unique_id=1233425640]
+layout_mode = 2
+text = "ДАВНИНА"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Control/Panel/VBoxContainer" unique_id=1696385741]
+layout_mode = 2
+text = "100"
+metadata/number = 0
+
+[node name="Button2" type="Button" parent="Control/Panel/VBoxContainer" unique_id=1214685850]
+layout_mode = 2
+text = "200"
+
+[node name="Button3" type="Button" parent="Control/Panel/VBoxContainer" unique_id=245125369]
+layout_mode = 2
+text = "300"
+
+[node name="Button4" type="Button" parent="Control/Panel/VBoxContainer" unique_id=779229790]
+layout_mode = 2
+text = "400"
+
+[node name="Button5" type="Button" parent="Control/Panel/VBoxContainer" unique_id=1849382981]
+layout_mode = 2
+text = "500"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="Control/Panel" unique_id=431767149]
+layout_mode = 0
+offset_left = 332.0
+offset_top = 145.0
+offset_right = 604.0
+offset_bottom = 744.0
+
+[node name="Label" type="Label" parent="Control/Panel/VBoxContainer2" unique_id=812349820]
+layout_mode = 2
+text = "ДАРУНКИ"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=63917231]
+layout_mode = 2
+text = "100"
+
+[node name="Button2" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=395944670]
+layout_mode = 2
+text = "200"
+
+[node name="Button3" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=699446637]
+layout_mode = 2
+text = "300"
+
+[node name="Button4" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=1699140478]
+layout_mode = 2
+text = "400"
+
+[node name="Button5" type="Button" parent="Control/Panel/VBoxContainer2" unique_id=11595888]
+layout_mode = 2
+text = "500"
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="Control/Panel" unique_id=2090473826]
+layout_mode = 0
+offset_left = 631.0
+offset_top = 145.0
+offset_right = 899.0
+offset_bottom = 744.0
+
+[node name="Label" type="Label" parent="Control/Panel/VBoxContainer3" unique_id=1027931983]
+layout_mode = 2
+text = "КРАЇНИ"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=1407247802]
+layout_mode = 2
+text = "100"
+
+[node name="Button2" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=1753242243]
+layout_mode = 2
+text = "200"
+metadata/number = 0
+
+[node name="Button3" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=1248166748]
+layout_mode = 2
+text = "300"
+
+[node name="Button4" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=279330715]
+layout_mode = 2
+text = "400"
+
+[node name="Button5" type="Button" parent="Control/Panel/VBoxContainer3" unique_id=1748699005]
+layout_mode = 2
+text = "500"
+
+[node name="Panel2" type="Panel" parent="Control" unique_id=2107588974]
+visible = false
+layout_mode = 0
+offset_left = 71.0
+offset_top = 246.0
+offset_right = 1098.0
+offset_bottom = 824.0
+theme = ExtResource("2_0e48y")
+theme_override_styles/panel = SubResource("StyleBoxFlat_epypp")
+
+[node name="Label" type="Label" parent="Control/Panel2" unique_id=1133537072]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 49.0
+offset_right = 981.0
+offset_bottom = 190.0
+text = "Вопрос 0. askbgasgbdaj?"
+
+[node name="LineEdit" type="LineEdit" parent="Control/Panel2" unique_id=788841410]
+layout_mode = 0
+offset_left = 67.0
+offset_top = 245.0
+offset_right = 940.0
+offset_bottom = 320.0
+
+[node name="Button" type="Button" parent="Control/Panel2" unique_id=1924696053]
+layout_mode = 0
+offset_left = 329.0
+offset_top = 390.0
+offset_right = 656.0
+offset_bottom = 481.0
+text = "ОТВЕТИТЬ"
+
+[connection signal="pressed" from="Control/Panel/VBoxContainer/Button" to="Control" method="_question"]
+[connection signal="pressed" from="Control/Panel/VBoxContainer3/Button2" to="Control" method="_question" flags=18]
+[connection signal="pressed" from="Control/Panel2/Button" to="Control" method="_answer"]
